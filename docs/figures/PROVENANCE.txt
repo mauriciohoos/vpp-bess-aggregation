@@ -1,0 +1,4 @@
+Figures in this folder were produced by examples/run_demo.py
+window : 2025-06-02 to 2025-06-09 (end exclusive)
+solver : gurobi_persistent
+data   : synthetic demo dataset (scripts/generate_demo_data.py)

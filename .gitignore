@@ -1,0 +1,38 @@
+# ── Case-study and licensed data: NEVER commit ──────────────────────────────
+#   The model was developed on measured smart-meter data and licensed market
+#   data that may not be published. Keep any such folder outside the
+#   repository, or inside one of these ignored paths.
+Case_Study_Data/
+Market_Data/
+data/private/
+data/case_study/
+*.parquet
+
+# ── Model output ─────────────────────────────────────────────────────────────
+results/
+_regression/
+*.pkl
+data_quality_*.xlsx
+
+# ── Solver licences and secrets ──────────────────────────────────────────────
+gurobi.lic
+*.lic
+.env
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# ── Editors and OS ───────────────────────────────────────────────────────────
+.spyproject/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

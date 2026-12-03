@@ -1,0 +1,32 @@
+{
+  "title": "vpp-bess-aggregation: a rolling-horizon MILP for aggregating residential battery storage into a virtual power plant",
+  "description": "An open-source Pyomo model that dispatches a fleet of residential battery energy storage systems first for their own buildings (self-consumption, peak shaving) and then as one virtual power plant on the Dutch day-ahead, intraday, FCR and aFRR markets and through passive imbalance settlement. Tenant and housing-association ledgers are kept separate and traded off by four objective modes (cooperative, epsilon-constraint, fixed share, lexicographic); the lexicographic mode can guarantee the tenants a true zero concession per site over the whole run. Battery wear is priced linearly or by a depth-dependent Woehler curve. Developed for a master's thesis at Utrecht University; ships with a synthetic demo dataset, an input-data audit, Excel/figure reporting and a test suite that runs on the open-source HiGHS solver.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Hoos, Mauricio",
+      "affiliation": "Utrecht University"
+    }
+  ],
+  "keywords": [
+    "virtual power plant",
+    "battery energy storage",
+    "mixed-integer linear programming",
+    "rolling horizon",
+    "Dutch electricity markets",
+    "aFRR",
+    "FCR",
+    "peak shaving",
+    "battery degradation",
+    "Pyomo"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.apenergy.2026.129215",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}

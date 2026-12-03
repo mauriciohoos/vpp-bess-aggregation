@@ -1,0 +1,83 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "vpp-bess-aggregation: a rolling-horizon MILP for aggregating residential battery storage into a virtual power plant"
+abstract: >-
+  An open-source Pyomo model that dispatches a fleet of residential battery
+  energy storage systems first for their own buildings (self-consumption, peak
+  shaving) and then as one virtual power plant on the Dutch day-ahead,
+  intraday, FCR and aFRR markets and through passive imbalance settlement,
+  with separate ledgers for tenants and the
+  housing association, depth-dependent battery wear and a rolling horizon.
+  Developed for a master's thesis at Utrecht University; ships with a
+  synthetic demo dataset.
+authors:
+  - family-names: Hoos
+    given-names: Mauricio
+    affiliation: Utrecht University
+  - family-names: Coccato
+    given-names: Simone
+    affiliation: Utrecht University
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/mauriciohoos/vpp-bess-aggregation"
+keywords:
+  - virtual power plant
+  - battery energy storage
+  - mixed-integer linear programming
+  - rolling horizon
+  - Dutch electricity markets
+  - aFRR
+  - FCR
+  - peak shaving
+  - battery degradation
+references:
+  # The journal article describing this model. In preparation: on publication add
+  # journal, volume, year and doi (and move it to preferred-citation).
+  - type: article
+    status: in-preparation
+    authors:
+      - family-names: Coccato
+        given-names: Simone
+      - family-names: Barhmi
+        given-names: Khadija
+      - family-names: Hoos
+        given-names: Mauricio
+      - family-names: Lampropoulos
+        given-names: Ioannis
+      - family-names: van Sark
+        given-names: Wilfried
+    title: "Aggregation of Distributed Batteries into a Virtual Power Plant - A Dutch case study"
+  - type: article
+    authors:
+      - family-names: Coccato
+        given-names: Simone
+      - family-names: Bontekoe
+        given-names: Eelke
+      - family-names: Lampropoulos
+        given-names: Ioannis
+      - family-names: van Sark
+        given-names: Wilfried
+    title: "Unlocking flexibility in buildings through batteries: a case study of the Netherlands"
+    journal: Applied Energy
+    volume: 427
+    start: 129215
+    year: 2026
+    doi: 10.1016/j.apenergy.2026.129215
+  - type: article
+    authors:
+      - family-names: Brinkel
+        given-names: N. B. G.
+      - family-names: Schram
+        given-names: W. L.
+      - family-names: AlSkaif
+        given-names: T. A.
+      - family-names: Lampropoulos
+        given-names: I.
+      - family-names: van Sark
+        given-names: W. G. J. H. M.
+    title: "Should we reinforce the grid? Cost and emission optimization of electric vehicle charging under different transformer limits"
+    journal: Applied Energy
+    volume: 276
+    year: 2020
+    doi: 10.1016/j.apenergy.2020.115285
