@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "vpp-bess-aggregation: a rolling-horizon MILP for aggregating residential battery storage into a virtual power plant"
+title: "VPP BESS Aggregation: a rolling-horizon MILP for aggregating residential battery storage into a virtual power plant"
 abstract: >-
   An open-source Pyomo model that dispatches a fleet of residential battery
   energy storage systems first for their own buildings (self-consumption, peak
@@ -19,6 +19,7 @@ authors:
     given-names: Simone
     affiliation: Utrecht University
 version: 1.0.0
+date-released: "2026-12-08"
 license: MIT
 repository-code: "https://github.com/mauriciohoos/vpp-bess-aggregation"
 keywords:
